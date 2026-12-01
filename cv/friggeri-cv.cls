@@ -115,7 +115,7 @@ BoldItalicFont=texgyreheros-bolditalic.otf
   \begin{tikzpicture}[remember picture,overlay]
     \node [rectangle, fill=fillheader, anchor=north, minimum width=\paperwidth, minimum height=3.5cm] (box) at (current page.north){};
     \node[inner sep=0pt] (russell) at (13,0.6)
-    {\includegraphics[scale=0.5]{img/logo.png}};
+    {\includegraphics[width=58.5pt]{img/logo.pdf}};
     
     \node [right=-4.9cm] (name) at (box) {%
       \fontsize{30pt}{62pt}\color{header}%

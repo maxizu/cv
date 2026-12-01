@@ -84,7 +84,7 @@ BoldItalicFont=texgyreheros-bolditalic.otf
       \bodyfont #3%
     };
     \node [anchor=east, xshift=-1.5cm] (logo) at (box.east)
-    {\includegraphics[scale=0.4]{img/logo.png}};
+    {\includegraphics[width=46.8pt]{img/logo.pdf}};
   \end{tikzpicture}
   \vspace{2cm}
   \vspace{-2\parskip}

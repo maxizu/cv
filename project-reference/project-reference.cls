@@ -75,11 +75,11 @@ BoldItalicFont=texgyreheros-bolditalic.otf
 \newcommand{\header}[3]{%
   \begin{tikzpicture}[remember picture,overlay]
     \node [rectangle, fill=fillheader, anchor=north, minimum width=\paperwidth, minimum height=3.5cm] (box) at (current page.north){};
-    \node [anchor=west, xshift=1.5cm] (name) at (box.west) {%
+    \node [anchor=west, xshift=1.5cm, inner sep=0pt] (name) at (box.west) {%
       \fontsize{30pt}{36pt}\selectfont\color{header}%
       {\thinfont #1}{\bodyfont  #2}
     };
-    \node [anchor=south west, yshift=-0.8cm] (job) at (name.south west) {%
+    \node [anchor=south west, xshift=1.9pt, yshift=-0.8cm, inner sep=0pt] (job) at (name.south west) {%
       \fontsize{14pt}{18pt}\selectfont\color{pblue}%
       \bodyfont #3%
     };
